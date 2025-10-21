@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Parroquia San Isidro Labrador - Gestión",
+  "description": "Una aplicación para la gestión de pagos de celebraciones, intenciones de misas y registros parroquiales para la Parroquia San Isidro Labrador. Permite registrar nuevos pagos, consultar recibos por folio, celebración o nombre, y administrar las intenciones de las misas con una opción para exportar a Word.",
+  "requestFramePermissions": []
+}
